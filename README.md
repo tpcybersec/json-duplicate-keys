@@ -16,11 +16,11 @@
 
 ---
 # 🛠️ Installation
-#### From PyPI:
+#### From PyPI
 ```console
 pip install json-duplicate-keys
 ```
-#### From Source:
+#### From Source
 ```console
 git clone https://github.com/TPCyberSec/json-duplicate-keys.git --branch <Branch/Tag>
 cd json-duplicate-keys
@@ -408,6 +408,9 @@ print(JDKSObject.getObject())
 
 ---
 # 📝 CHANGELOG
+### [json-duplicate-keys v2026.12.12](https://github.com/TPCyberSec/json-duplicate-keys/tree/2026.12.12)
+- **Fixed**: The `get` function now respects custom `separator` and `parse_index` values
+
 ### [json-duplicate-keys v2026.5.18](https://github.com/TPCyberSec/json-duplicate-keys/tree/2026.5.18)
 - **Fixed**: Issue when setting/inserting/updating values in the JSON_DUPLICATE_KEYS object
 

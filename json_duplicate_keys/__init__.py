@@ -257,7 +257,7 @@ class JSON_DUPLICATE_KEYS:
 			return {"name":name, "value":"JSON_DUPLICATE_KEYS_ERROR"}
 
 		Jobj = JSON_DUPLICATE_KEYS(self.__Jobj)
-		Jobj.flatten()
+		Jobj.flatten(separator=separator, parse_index=parse_index)
 		Jname = []
 		Jval = self.__Jobj
 		name_split = name.split(separator)
